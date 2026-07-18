@@ -1,16 +1,66 @@
-# React + Vite
+# MediBook - Hospital Appointment System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+MediBook is a full-stack hospital appointment management system built with React, Node.js, Express, and MySQL.
 
-Currently, two official plugins are available:
+It allows patients to book and manage appointments, doctors to review and update appointments, and administrators to manage doctors, users, and hospital activity.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+### Patient
+- Register and log in securely
+- View available doctors
+- Book appointments
+- View appointment history
+- Update profile
+- Change password
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Doctor
+- Secure doctor dashboard
+- View assigned appointments
+- Update appointment status
+- Manage patient appointments
 
-## Expanding the ESLint configuration
+### Admin
+- Admin dashboard with statistics
+- Add and manage doctors
+- View recent appointments
+- View recent doctors
+- Manage appointment status
+- Monitor hospital activity
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech Stack
+
+### Frontend
+- React
+- Vite
+- Bootstrap
+- Custom CSS
+- Axios
+- React Router
+- React Hot Toast
+
+### Backend
+- Node.js
+- Express.js
+- JWT Authentication
+- bcrypt
+- REST API
+
+### Database
+- MySQL
+
+## Project Structure
+
+```text
+hospital-appointment-system/
+├── frontend/
+│   ├── src/
+│   ├── public/
+│   └── package.json
+├── backend/
+│   ├── controllers/
+│   ├── routes/
+│   ├── middleware/
+│   ├── config/
+│   └── package.json
+└── README.md
